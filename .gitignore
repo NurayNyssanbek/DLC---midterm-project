@@ -1,0 +1,8 @@
+# the dataset and files derived from it must NOT be committed
+data/
+*.csv
+!splits/*.csv
+*.zip
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
